@@ -1,1 +1,5 @@
-# git_testappru
+"slow learning is the way"
+"dont rush"
+"take it easy"
+"its you vs you"
+"no ego no tension go with ease"
